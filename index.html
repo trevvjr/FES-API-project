@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Anime Library</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="main-header">
+    <div class="header-overlay">
+      <nav class="nav-bar" aria-label="Main navigation">
+        <a class="brand" href="index.html">Anime Library</a>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html">Anime List</a></li>
+          <li><a href="#">Top Rated</a></li>
+          <li><a href="#">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-copy">
+        <p class="eyebrow">Curated manga collection</p>
+        <h1 class="header-title">Explore trending manga with live search, advanced sorting, and cinematic card layouts.</h1>
+        <p class="header-tagline">A modern manga library interface designed with clarity, animation, and refined user experience.</p>
+      </div>
+
+      <div class="header-controls">
+        <input id="searchInputHeader" type="search" placeholder="Search manga..." aria-label="Search manga">
+        <button id="themeToggle" class="theme-btn" aria-pressed="false">Light Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="controls">
+      <div class="left-controls">
+        <input id="searchInput" type="search" placeholder="Search manga..." aria-label="Search manga">
+      </div>
+      <div class="right-controls">
+        <label for="sortSelect" class="sr-only">Sort</label>
+        <select id="sortSelect" aria-label="Sort manga">
+          <option value="newest">Newest → Oldest</option>
+          <option value="oldest">Oldest → Newest</option>
+          <option value="az">A → Z</option>
+          <option value="za">Z → A</option>
+        </select>
+      </div>
+    </div>
+
+    <section id="animeGrid" class="anime-grid" aria-live="polite"></section>
+    <div id="pagination" class="pagination" aria-label="Pagination"></div>
+  </main>
+
+  <footer>
+    © 2026 Anime Library — Powered by AniList API
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
